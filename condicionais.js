@@ -19,9 +19,14 @@ else if (operacao === 'multiplicacao') {
 //    R$ 10999 a acima: 5% de bônus
 //    R$ 6999 a acima: 7% de bônus
 //    R$ 3999 p  acima: 9% de bônus
-const salario = 2000;
+const salario = 7000;
 
 if (salario >= 11000) {
     console.log('Bônus de 3%');
-    
+} else if (salario >= 7000) {
+    console.log('Bônus de 5%');
+} else if (salario >= 4000) {
+    console.log('Bônus de 7%');
+} else {
+    console.log('Bônus de 9%'); 
 }
